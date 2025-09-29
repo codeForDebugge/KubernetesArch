@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\Amit\Kubernetes-Archi\KubernetesArch\build\CMakeFiles\d9ccae0ddd14d993536fe2cd12342a48\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{111A5B81-69C7-3315-823C-050B2D253060}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
