@@ -1,0 +1,10 @@
+^E:\AMIT\KUBERNETES-ARCHI\KUBERNETESARCH\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/Amit/Kubernetes-Archi/KubernetesArch -BE:/Amit/Kubernetes-Archi/KubernetesArch/build --check-stamp-file E:/Amit/Kubernetes-Archi/KubernetesArch/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
